@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: codepulse-for-fly-io
+    name: codepulse-render-test-3
     runtime: python
     buildCommand: pip install -r requirements.txt
     startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
